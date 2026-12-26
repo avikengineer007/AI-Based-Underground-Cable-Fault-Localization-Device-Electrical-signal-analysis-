@@ -1,0 +1,79 @@
+{
+  "classification": {
+    "physics_f1_macro": 0.7300000000000001,
+    "rf_f1_macro": 0.8611053236721686,
+    "gb_f1_macro": 0.8710907350807323,
+    "rf_confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        48,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        13,
+        47,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        60
+      ]
+    ]
+  },
+  "distance_regression": {
+    "physics_only": {
+      "mae_m": 452.59343546756475,
+      "mae_pct": 22.629671773378238,
+      "max_err_m": 1900.0,
+      "max_err_pct": 95.0
+    },
+    "physics_coverage": 0.84,
+    "rf_ml_only": {
+      "mae_m": 238.845,
+      "mae_pct": 11.94225,
+      "max_err_m": 1259.0,
+      "max_err_pct": 62.949999999999996
+    },
+    "gb_ml_only": {
+      "mae_m": 246.64114998588303,
+      "mae_pct": 12.332057499294152,
+      "max_err_m": 1226.6141036393662,
+      "max_err_pct": 61.33070518196831
+    },
+    "rf_hybrid": {
+      "mae_m": 233.415,
+      "mae_pct": 11.67075,
+      "max_err_m": 1356.0,
+      "max_err_pct": 67.80000000000001
+    },
+    "gb_hybrid": {
+      "mae_m": 235.78760474099016,
+      "mae_pct": 11.789380237049508,
+      "max_err_m": 1337.6028075945717,
+      "max_err_pct": 66.88014037972859
+    },
+    "rf_hybrid_mean_uncertainty_m": 198.40351250893866,
+    "rf_hybrid_unable_to_locate_rate": 0.235
+  }
+}
