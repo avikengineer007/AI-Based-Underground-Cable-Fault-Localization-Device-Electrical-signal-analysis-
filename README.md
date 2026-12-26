@@ -1,0 +1,2 @@
+# AI-Based-Underground-Cable-Fault-Localization-Device-Electrical-signal-analysis-
+Extra-low-voltage (≤5V) AI-based underground cable fault localization benchtop device (2 km scaled model). Combines physics estimators (Murray loop, 4-wire voltage drop, capacitance ratio) with ML (Random Forest/Gradient Boosting) on ESP32 + ADS1115, plus a full Python simulator &amp; dashboard for fault classification and distance estimation.
